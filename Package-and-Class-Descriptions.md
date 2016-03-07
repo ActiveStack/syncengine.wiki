@@ -7,4 +7,15 @@ The base package is `com.percero` because Percero was the original name of the f
     * `hibernate` - Support classes for using hibernate (mysql) as your authentication persistence layer.
     * `services` - Service classes for out-of-the-box authentication providers
     * `vo`- All "Value Objects" or POJOs to support authentication message passing.
-  * 
+  * `sync` - All framework support classes for handling syncronization
+    * `access` - Support classes for implementing access controls for sync
+    * `annotations` - Active Stack annotation definitions
+    * `cache` - Sync caching support
+    * `connectors` - Various connection support
+    * `cw` - Change watcher support
+    * `dao` - Data Access Object persistence pattern support
+    * `datastore` - Old cache package
+    * `exceptions` - Active Stack custom exceptions
+    * `helpers` - Hooks into specific processing points (e.g. post save processing).
+    * `hibernate` - Support for hibernate as persistence pattern.
+    * `jobs` - Update table implementation. Should really be renamed...
